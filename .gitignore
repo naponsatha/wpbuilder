@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+
+# Editor/tooling
+.claude/
+
+# Local scratch / aliases / refs not for sharing
+*.alias
+Page รับทำ Website.md alias
+ref/
+
+# Build artifacts (zips are large; theme source is tracked instead)
+*.zip
+
+# Original handoff bundle (prototype lives at root index.html now)
+design_handoff_wpbuilder_home/

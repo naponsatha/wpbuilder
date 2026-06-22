@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>wpbuilder</title>
+  <link>https://wpbuilder.co.th</link>
+  <description>รับทำเว็บไซต์ SEO Google Ads</description>
+  <language>th</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+
+  <wp:tag>
+    <wp:term_id>900</wp:term_id>
+    <wp:tag_slug>portfolio</wp:tag_slug>
+    <wp:tag_name><![CDATA[portfolio]]></wp:tag_name>
+  </wp:tag>
+
+  <!-- ===== Portfolio item 1 ===== -->
+  <item>
+    <title>Siri Property</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>เว็บไซต์อสังหาริมทรัพย์ระดับพรีเมียม Siri Property — ออกแบบให้ดูน่าเชื่อถือ โหลดเร็ว พร้อมระบบค้นหาโครงการและฟอร์มติดต่อ ช่วยเปลี่ยนผู้เข้าชมเป็นลีดคุณภาพ</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Real Estate · Website]]></excerpt:encoded>
+    <wp:post_name>siri-property</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <category domain="post_tag" nicename="portfolio"><![CDATA[portfolio]]></category>
+    <wp:postmeta><wp:meta_key>portfolio_cat</wp:meta_key><wp:meta_value><![CDATA[Real Estate · Website]]></wp:meta_value></wp:postmeta>
+  </item>
+
+  <!-- ===== Portfolio item 2 ===== -->
+  <item>
+    <title>Baan Organic</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>ร้านค้าออนไลน์สินค้าออร์แกนิก Baan Organic — เว็บ E-commerce พร้อมระบบตะกร้า ชำระเงิน และโครงสร้าง SEO ที่ช่วยให้สินค้าติดอันดับ Google</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[E-commerce · Web + SEO]]></excerpt:encoded>
+    <wp:post_name>baan-organic</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <category domain="post_tag" nicename="portfolio"><![CDATA[portfolio]]></category>
+    <wp:postmeta><wp:meta_key>portfolio_cat</wp:meta_key><wp:meta_value><![CDATA[E-commerce · Web + SEO]]></wp:meta_value></wp:postmeta>
+  </item>
+
+  <!-- ===== Portfolio item 3 ===== -->
+  <item>
+    <title>Dental Clinic</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>เว็บไซต์คลินิกทันตกรรม — ดีไซน์สะอาด ดูเป็นมืออาชีพ พร้อมระบบนัดหมายและฟอร์มติดต่อ เพิ่มความน่าเชื่อถือให้คลินิก</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Healthcare · Website]]></excerpt:encoded>
+    <wp:post_name>dental-clinic</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <category domain="post_tag" nicename="portfolio"><![CDATA[portfolio]]></category>
+    <wp:postmeta><wp:meta_key>portfolio_cat</wp:meta_key><wp:meta_value><![CDATA[Healthcare · Website]]></wp:meta_value></wp:postmeta>
+  </item>
+
+  <!-- ===== Portfolio item 4 ===== -->
+  <item>
+    <title>Cafe Lumière</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>เว็บไซต์ร้านกาแฟ Cafe Lumière — บรรยากาศอบอุ่น แสดงเมนู ที่ตั้ง และเรื่องราวของแบรนด์ พร้อมเชื่อมต่อโซเชียลและแผนที่</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[F&B · Website]]></excerpt:encoded>
+    <wp:post_name>cafe-lumiere</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <category domain="post_tag" nicename="portfolio"><![CDATA[portfolio]]></category>
+    <wp:postmeta><wp:meta_key>portfolio_cat</wp:meta_key><wp:meta_value><![CDATA[F&B · Website]]></wp:meta_value></wp:postmeta>
+  </item>
+
+  <!-- ===== Contact page ===== -->
+  <item>
+    <title>Contact</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>ติดต่อทีมงาน wpbuilder — โทร 02-114-5678 หรือ Add LINE @wpbuilder</p>]]></content:encoded>
+    <wp:post_name>contact</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+  </item>
+
+</channel>
+</rss>

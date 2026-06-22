@@ -1,0 +1,13 @@
+/*
+Theme Name: wpbuilder — รับทำเว็บไซต์
+Theme URI: https://wpbuilder.co.th
+Author: wpbuilder
+Version: 1.0.0
+Description: Landing page theme for wpbuilder's "รับทำเว็บไซต์" page. ACF-driven sections + Portfolio pulled from posts tagged "portfolio". Built from the static React prototype.
+Requires at least: 6.0
+Requires PHP: 8.0
+License: GPL v2 or later
+Text Domain: wpbuilder
+*/
+
+/* Actual styles live in assets/css/main.css (enqueued via functions.php). */
